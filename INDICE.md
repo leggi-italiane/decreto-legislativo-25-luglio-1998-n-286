@@ -15,7 +15,7 @@
 - [Art. 9. · Carta di soggiorno (Legge 6 marzo 1998, n. 40, art. 7)](art-009.md)
 - [III](altro/chp_III.md)
 - [Art. 10. · Respingimento (Legge 6 marzo 1998, n. 40, art. 8)](art-010.md)
-- [Art. 11.](art-011.md)
+- [Art. 11. · Potenziamento e coordinamento dei controlli di frontiera (Legge 6 marzo 1998, n. 40, art. 9)](art-011.md)
 - [Art. 12.](art-012.md)
 - [Art. 13.](art-013.md)
 - [Art. 14. · Esecuzione dell'espulsione (Legge 6 marzo 1998, n. 40, art. 12)](art-014.md)
