@@ -1,0 +1,19 @@
+IL PRESIDENTE DELLA REPUBBLICA
+
+Visto l'articolo 87 della Costituzione;
+
+Visto l'articolo 47, comma 1, della legge 6 marzo 1998, n. 40, recante delega al Governo per l'emanazione di un decreto legislativo contenente il testo unico delle disposizioni concernenti gli stranieri, nel quale devono essere riunite e coordinate tra loro e con le norme della citata legge 6 marzo 1998, n. 40, con le modifiche a tal fine necessarie, le disposizioni vigenti in materia di stranieri contenute nel testo unico delle leggi di pubblica sicurezza, approvato con regio decreto 18 giugno 1931, n. 773, non compatibili con le disposizioni della predetta legge n. 40 del 1998, le disposizioni della legge 30 dicembre 1986, n. 943, e quelle dell'articolo 3, comma 13, della legge 8 agosto 1995 n. 335, compatibili con le disposizioni della medesima legge n. 40;
+
+Vista la legge 23 agosto 1988, n. 400;
+
+Vista la preliminare deliberazione del Consiglio dei Ministri, adottata nella riunione del 9 giugno 1998;
+
+Udito il parere del Consiglio di Stato, espresso dalla sezione consultiva per gli atti normativi nell'adunanza del 15 giugno 1998;
+
+Acquisito il parere delle competenti commissioni del Senato della Repubblica e della Camera dei deputati;
+
+Viste le deliberazioni del Consiglio dei Ministri, adottate nelle riunioni del 22 luglio 1998 e del 24 luglio 1998;
+
+Sulla proposta del Presidente del Consiglio dei Ministri, del Ministro per la solidarieta' sociale, del Ministro degli affari esteri, del Ministro dell'interno, di concerto con il Ministro di grazia e giustizia, con il Ministro del tesoro, del bilancio e della programmazione economica, con il Ministro della sanita', con il Ministro della pubblica istruzione e dell'universita' e della ricerca scientifica e tecnologica, con il Ministro del lavoro e della previdenza sociale e con il Ministro per la funzione pubblica e gli affari regionali;
+
+EMANA il seguente decreto legislativo:
