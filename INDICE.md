@@ -39,6 +39,7 @@
 - [Art. 26. · Ingresso e soggiorno per lavoro autonomo (Legge 6 marzo 1998, n. 40, art. 24)](art-026.md)
 - [art. 27](art-027.md)
 - [Art. 27-bis. · (Ingresso e soggiorno per volontariato).](art-027-bis.md)
+- [Art. 27-ter. · (Ingresso e soggiorno per ricerca scientifica).](art-027-ter.md)
 - [TITOLO IV · DIRITTO ALL'UNITA' FAMILIARE E TUTELA DEI MINORI](altro/chp_VI.md)
 - [Art. 28.](art-028.md)
 - [Art. 29. · (Ricongiungimento familiare).](art-029.md)
