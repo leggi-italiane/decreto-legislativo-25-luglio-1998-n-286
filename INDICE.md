@@ -23,7 +23,6 @@
 - [Art. 11. · Potenziamento e coordinamento dei controlli di frontiera (Legge 6 marzo 1998, n. 40, art. 9)](art-011.md)
 - [Art. 12. · Disposizioni contro le immigrazioni clandestine (Legge 6 marzo 1998, n. 40, art. 10)](art-012.md)
 - [Art. 13. · Espulsione amministrativa (Legge 6 marzo 1998, n. 40, art. 11)](art-013.md)
-- [Art. 13-bis. · Partecipazione dell'amministrazione nei procedimenti in camera di consiglio).](art-013-bis.md)
 - [Art. 14. · Esecuzione dell'espulsione (Legge 6 marzo 1998, n. 40, art. 12)](art-014.md)
 - [Art. 14-bis. · (Fondo rimpatri).](art-014-bis.md)
 - [Art. 14-ter. · (Programmi di rimpatrio assistito).](art-014-ter.md)
