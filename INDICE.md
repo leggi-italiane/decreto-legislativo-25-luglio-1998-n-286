@@ -32,6 +32,7 @@
 - [Art. 17. · Diritto di difesa (Legge 6 marzo 1998, n. 40, art. 15)](art-017.md)
 - [IV](altro/chp_IV.md)
 - [Art. 18. · Soggiorno per motivi di protezione sociale (Legge 6 marzo 1998, n. 40, art. 16)](art-018.md)
+- [Art. 18-bis. · (Permesso di soggiorno per le vittime di violenza domestica)](art-018-bis.md)
 - [Art. 19.](art-019.md)
 - [Art. 20.](art-020.md)
 - [TITOLO III · DISCIPLINA DEL LAVORO](altro/chp_V.md)
