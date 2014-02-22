@@ -14,6 +14,8 @@ d) le condizioni per la revoca dell'iscrizione nel caso di inosservanza alle nor
 
 3. Il ricercatore e l'istituto di ricerca di cui al comma 1 stipulano una convenzione di accoglienza con cui il ricercatore si impegna a realizzare il progetto di ricerca e l'istituto si impegna ad accogliere il ricercatore. Il progetto di ricerca deve essere approvato dagli organi di amministrazione dell'istituto medesimo che valutano l'oggetto della ricerca, i titoli in possesso del ricercatore rispetto all'oggetto della ricerca, certificati con una copia autenticata del titolo di studio, ed accertano la disponibilita' delle risorse finanziarie per la sua realizzazione. La convenzione stabilisce il rapporto giuridico e le condizioni di lavoro del ricercatore, le risorse mensili messe a sua disposizione, pari ad almeno il doppio dell'assegno sociale, le spese per il viaggio di ritorno, la stipula di una polizza assicurativa per malattia per il ricercatore ed i suoi familiari ovvero l'obbligo per l'istituto di provvedere alla loro iscrizione al Servizio sanitario nazionale.
 
+3-bis. La sussistenza delle risorse mensili di cui al comma 3 e' accertata e dichiarata da parte dell'istituto di ricerca nella convenzione di accoglienza, anche nel caso in cui la partecipazione del ricercatore al progetto di ricerca benefici del sostegno finanziario dell'Unione Europea, di un'organizzazione internazionale, di altro istituto di ricerca o di un soggetto estero ad esso assimilabile.
+
 4. La domanda di nulla osta per ricerca scientifica, corredata dell'attestato di iscrizione all'elenco di cui al comma 1 e di copia autentica della convenzione di accoglienza di cui al comma 3, e' presentata dall'istituto di ricerca allo sportello unico per l'immigrazione presso la prefettura-ufficio territoriale del Governo competente per il luogo ove si svolge il programma di ricerca. Lo Sportello, acquisito dalla Questura il parere sulla insussistenza di motivi ostativi all'ingresso dello straniero nel territorio nazionale, rilascia il nulla osta.
 
 5. La convenzione di accoglienza decade automaticamente nel caso di diniego al rilascio del nulla osta.
@@ -24,7 +26,7 @@ d) le condizioni per la revoca dell'iscrizione nel caso di inosservanza alle nor
 
 Nell'attesa del rilascio del permesso di soggiorno e' comunque consentita l'attivita' di ricerca. Per le finalita' di cui all'articolo 9, ai titolari di permesso di soggiorno per ricerca scientifica rilasciato sulla base di una borsa di addestramento alla ricerca si applicano le disposizioni previste per i titolari di permesso per motivi di studio o formazione professionale.
 
-8. Il ricongiungimento familiare e' consentito al ricercatore, indipendentemente dalla durata del suo permesso di soggiorno, ai sensi e alle condizioni previste dall'articolo 29. Ai familiari e' rilasciato un permesso di soggiorno di durata pari a quello del ricercatore.
+8. Il ricongiungimento familiare e' consentito al ricercatore, indipendentemente dalla durata del suo permesso di soggiorno, ai sensi e alle condizioni previste dall'articolo 29 , ad eccezione del requisito di cui alla lettera a) del comma 3 del medesimo articolo. Ai familiari e' rilasciato un permesso di soggiorno di durata pari a quello del ricercatore.
 
 9. La procedura di cui al comma 4 si applica anche al ricercatore regolarmente soggiornante sul territorio nazionale ad altro titolo, diverso da quello per richiesta di asilo o di protezione temporanea.
 

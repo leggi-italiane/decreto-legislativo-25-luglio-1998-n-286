@@ -2,7 +2,7 @@
 
 1. L'ingresso ed il soggiorno, per periodi superiori a tre mesi e' consentito, al di fuori delle quote di cui all'articolo 3, comma 4, agli stranieri, di seguito denominati lavoratori stranieri altamente qualificati, che intendono svolgere prestazioni lavorative retribuite per conto o sotto la direzione o il coordinamento di un'altra persona fisica o giuridica e che sono in possesso:
 
-a) del titolo di istruzione superiore rilasciato da autorita' competente nel Paese dove e' stato conseguito che attesti il completamento di un percorso di istruzione superiore di durata almeno triennale e della relativa qualifica professionale superiore, come rientrante nei livelli 1, 2 e 3 della classificazione ISTAT delle professioni CP 2011 e successive modificazioni, attestata dal paese di provenienza e riconosciuta in Italia;
+a) del titolo di istruzione superiore rilasciato da autorita' competente nel Paese dove e' stato conseguito che attesti il completamento di un percorso di istruzione superiore di durata almeno triennale e di una qualifica professionale superiore, come rientrante nei livelli 1, 2 e 3 della classificazione ISTAT delle professioni CP 2011 e successive modificazioni, attestata dal paese di provenienza e riconosciuta in Italia;
 
 b) dei requisiti previsti dal decreto legislativo 6 novembre 2007, n. 206, limitatamente all'esercizio di professioni regolamentate.
 
@@ -42,7 +42,7 @@ l) che sono destinatari di un provvedimento di espulsione anche se sospeso.
 
 a) la proposta di contratto di lavoro o l'offerta di lavoro vincolante della durata di almeno un anno, per lo svolgimento di una attivita' lavorativa che richiede il possesso di una qualifica professionale superiore, come indicata al comma 1, lettera a);
 
-b) il titolo di istruzione e la relativa qualifica professionale superiore, come indicati al comma 1, lettera a), posseduti dallo straniero;
+b) il titolo di istruzione e la ... qualifica professionale superiore, come indicati al comma 1, lettera a), posseduti dallo straniero;
 
 c) l'importo dello stipendio annuale lordo, come ricavato dal contratto di lavoro ovvero dall'offerta vincolante, che non deve essere inferiore al triplo del livello minimo previsto per l'esenzione dalla partecipazione alla spesa sanitaria.
 
