@@ -22,4 +22,4 @@ c) sottoscrizione da parte dell'organizzazione promotrice del programma di volon
 
 5. Il permesso di soggiorno e' richiesto e rilasciato ai sensi delle disposizioni vigenti, per la durata del programma di volontariato e di norma per un periodo non superiore ad un anno. In casi eccezionali, specificamente individuati nei programmi di volontariato e valutati sulla base di apposite direttive che saranno emanate dalle Amministrazioni interessate, il permesso puo' avere una durata superiore e comunque pari a quella del programma. In nessun caso il permesso di soggiorno, che non e' rinnovabile ne' convertibile in altra tipologia di permesso di soggiorno, puo' avere durata superiore a diciotto mesi.
 
-6. Il periodo di durata del permesso di soggiorno rilasciato ai sensi della presente disposizione non e' computabile ai fini del rilascio del permesso di soggiorno CE per soggiornanti di lungo periodo di cui all'articolo 9-bis.
+6. Il periodo di durata del permesso di soggiorno rilasciato ai sensi della presente disposizione non e' computabile ai fini del rilascio del permesso di soggiorno UE per soggiornanti di lungo periodo di cui all'articolo 9-bis.
