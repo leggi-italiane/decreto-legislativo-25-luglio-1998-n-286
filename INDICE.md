@@ -39,7 +39,7 @@
 - [art. 21](art-021.md)
 - [Art. 22. · Lavoro subordinato a tempo determinato e indeterminato](art-022.md)
 - [Art. 23. · (Titoli di prelazione)](art-023.md)
-- [Art. 24. · (Lavoro stagionale)](art-024.md)
+- [Art. 24. · (Lavoro stagionale).](art-024.md)
 - [Art. 25. · Previdenza e assistenza per i lavoratori stagionali (Legge 6 marzo 1998, n. 40, art. 23)](art-025.md)
 - [Art. 26. · Ingresso e soggiorno per lavoro autonomo (Legge 6 marzo 1998, n. 40, art. 24)](art-026.md)
 - [art. 27](art-027.md)
