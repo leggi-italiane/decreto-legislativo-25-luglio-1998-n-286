@@ -42,6 +42,7 @@
 - [Art. 24. · (Lavoro stagionale).](art-024.md)
 - [Art. 25. · Previdenza e assistenza per i lavoratori stagionali (Legge 6 marzo 1998, n. 40, art. 23)](art-025.md)
 - [Art. 26. · Ingresso e soggiorno per lavoro autonomo (Legge 6 marzo 1998, n. 40, art. 24)](art-026.md)
+- [Art. 26-bis. · (Ingresso e soggiorno per investitori).](art-026-bis.md)
 - [art. 27](art-027.md)
 - [Art. 27-bis. · (Ingresso e soggiorno per volontariato).](art-027-bis.md)
 - [Art. 27-ter. · (Ingresso e soggiorno per ricerca scientifica).](art-027-ter.md)
