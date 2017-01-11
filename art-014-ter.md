@@ -20,4 +20,6 @@ c) siano destinatari di un provvedimento di espulsione come sanzione penale o co
 
 7. Al finanziamento dei programmi di rimpatrio volontario assistito di cui al comma 1 si provvede nei limiti :
 
+a) delle risorse disponibili del Fondo rimpatri, di cui all'articolo 14-bis, individuate annualmente con decreto del Ministro dell'interno;
+
 b) delle risorse disponibili dei fondi europei destinati a tale scopo, secondo le relative modalita' di gestione.
