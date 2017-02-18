@@ -21,6 +21,7 @@
 - [III](altro/chp_III.md)
 - [Art. 10. · Respingimento (Legge 6 marzo 1998, n. 40, art. 8)](art-010.md)
 - [Art. 10-bis. · (Ingresso e soggiorno illegale nel territorio dello Stato).](art-010-bis.md)
+- [art. 10-ter](art-010-ter.md)
 - [Art. 11. · Potenziamento e coordinamento dei controlli di frontiera (Legge 6 marzo 1998, n. 40, art. 9)](art-011.md)
 - [Art. 12. · Disposizioni contro le immigrazioni clandestine (Legge 6 marzo 1998, n. 40, art. 10)](art-012.md)
 - [Art. 13. · Espulsione amministrativa (Legge 6 marzo 1998, n. 40, art. 11)](art-013.md)
