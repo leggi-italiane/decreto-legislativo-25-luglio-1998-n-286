@@ -1,4 +1,4 @@
-## Art. 26-bis. · (Ingresso e soggiorno per investitori).
+## Art. 26-bis. · (Ingresso e soggiorno per investitori)
 
 1. L'ingresso e il soggiorno per periodi superiori a tre mesi sono consentiti, al di fuori delle quote di cui all'articolo 3, comma 4, agli stranieri che intendono effettuare:
 
@@ -26,7 +26,7 @@ d) dichiarazione scritta di cui al comma 1, lettera c), numero 2), contenente un
 
 3. L'autorita' amministrativa individuata con il decreto di cui al comma 2, all'esito di una valutazione positiva della documentazione ricevuta, trasmette il nulla osta alla rappresentanza diplomatica o consolare competente per territorio che, compiuti gli accertamenti di rito, rilascia il visto di ingresso per investitori con l'espressa indicazione "visto investitori".
 
-4. Ferma restando l'applicazione del decreto legislativo 21 novembre 2007, n. 231, ai fini della preliminare verifica sulla sussistenza delle condizioni per il rilascio del nulla osta di cui al comma 3, l'autorita' amministrativa individuata con il decreto di cui al comma 2 del presente articolo trasmette tempestivamente all'Unita' di informazione finanziaria le comunicazioni che attestano la provenienza lecita dei fondi unitamente ad ogni altra informazione, documento o atto disponibile sul soggetto che intende avvalersi della procedura di cui al medesimo comma 2, che siano ritenuti utili ai fini della verifica. Con il decreto di cui al comma 2 sono altresi' disciplinate le forme e le modalita' di attuazione delle predette verifiche preliminari, da concludere entro quindici giorni dalla trasmissione della documentazione di cui al primo periodo, del relativo scambio di informazioni e della partecipazione richiesta agli organi di cui all'articolo 8, comma 2, del medesimo decreto legislativo n. 231 del 2007.
+4. COMMA ABROGATO DAL D.LGS. 25 MAGGIO 2017, N. 90.
 
 5. Al titolare del visto per investitori e' rilasciato, in conformita' alle disposizioni del presente testo unico, un permesso di soggiorno biennale recante la dicitura "per investitori", revocabile anche prima della scadenza quando l'autorita' amministrativa individuata con il decreto di cui al comma 2 comunica alla questura che lo straniero non ha effettuato l'investimento o la donazione di cui al comma 1 entro tre mesi dalla data di ingresso in Italia o ha dismesso l'investimento prima della scadenza del termine di due anni di cui al comma 1, lettere a) e b).
 
@@ -36,4 +36,4 @@ d) dichiarazione scritta di cui al comma 1, lettera c), numero 2), contenente un
 
 8. Ai sensi dell'articolo 29, comma 4, e' consentito l'ingresso, al seguito dello straniero detentore del visto per investitori, dei familiari con i quali e' consentito il ricongiungimento ai sensi dello stesso articolo 29. Ai familiari e' rilasciato un visto per motivi familiari ai sensi dell'articolo 30.
 
-9. Chiunque, nell'ambito della procedura di cui al presente articolo, esibisce o trasmette atti o documenti falsi, in tutto o in parte, ovvero fornisce dati e notizie non rispondenti al vero e' punito con la reclusione da un anno e sei mesi a sei anni. In relazione alla certificazione di cui al comma 2, lettera c), del presente articolo, resta ferma l'applicabilita' degli articoli 648-bis, 648-ter e 648-ter.1 del codice penale e dell'articolo 12-quinquies del decreto-legge 8 giugno 1992, n. 306, convertito, con modificazioni, dalla legge 7 agosto 1992, n. 356
+9. Chiunque, nell'ambito della procedura di cui al presente articolo, esibisce o trasmette atti o documenti falsi, in tutto o in parte, ovvero fornisce dati e notizie non rispondenti al vero e' punito con la reclusione da un anno e sei mesi a sei anni. In relazione alla certificazione di cui al comma 2, lettera c), del presente articolo, resta ferma l'applicabilita' degli articoli 648-bis, 648-ter e 648-ter.1 del codice penale e dell'articolo 12-quinquies del decreto-legge 8 giugno 1992, n. 306, convertito, con modificazioni, dalla legge 7 agosto 1992, n. 356.
