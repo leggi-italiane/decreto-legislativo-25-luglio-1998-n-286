@@ -68,6 +68,7 @@
 - [Art. 38.](art-038.md)
 - [Art. 39. · Accesso ai corsi delle universita' (Legge 6 marzo 1998, n. 40, art. 37)](art-039.md)
 - [Art. 39-bis. · (Soggiorno di studenti, scambio di alunni, tirocinio professionale).](art-039-bis.md)
+- [Art. 39-ter. · (Disposizioni per i medici extracomunitari).](art-039-ter.md)
 - [X](altro/chp_X.md)
 - [Art. 40. · Centri di accoglienza. Accesso all'abitazione (Legge 6 marzo 1998, n. 40, art. 38)](art-040.md)
 - [Art. 41.](art-041.md)
