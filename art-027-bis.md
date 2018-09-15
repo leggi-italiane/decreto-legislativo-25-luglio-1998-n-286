@@ -26,7 +26,7 @@ c) l'organizzazione o l'ente di cui al comma 2, lettera a), non ha rispettato i 
 
 d) l'organizzazione o l'ente di cui al comma 2, lettera a), e' stata oggetto di sanzioni a causa di lavoro irregolare.
 
-4-ter. Nei casi di cui al comma 4-ter, lettere c) e d), la decisione di rifiuto o di revoca e' adottata nel rispetto del principio di proporzionalita' e tiene conto delle circostanze specifiche del caso. La revoca del nulla osta e' comunicata in via telematica agli uffici consolari all'estero.
+4-ter. Nei casi di cui al comma 4-bis, lettere c)
 
 5. Entro otto giorni lavorativi dall'ingresso nel territorio nazionale, il volontario dichiara la propria presenza allo sportello unico per l'immigrazione che ha rilasciato il nulla osta, ai fini dell'espletamento delle formalita' occorrenti al rilascio del permesso di soggiorno ai sensi del presente testo unico. Il permesso di soggiorno, che reca la dicitura «volontario» e' rilasciato dal questore, con le modalita' di cui all'articolo 5, comma 8, entro quarantacinque giorni dall'espletamento delle formalita' di cui al primo periodo, per la durata del programma di volontariato e di norma per un periodo non superiore ad un anno. In casi eccezionali, specificamente individuati nei programmi di volontariato e valutati sulla base di apposite direttive che saranno emanate dalle Amministrazioni interessate, il permesso puo' avere una durata superiore e comunque pari a quella del programma. In nessun caso il permesso di soggiorno, che non e' rinnovabile ne' convertibile in altra tipologia di permesso di soggiorno, puo' avere durata superiore a diciotto mesi.
 
