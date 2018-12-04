@@ -16,7 +16,7 @@ c) agli stranieri in possesso dei requisiti di cui al comma 1, regolarmente sogg
 
 3. Le disposizioni di cui al comma 1 non si applicano agli stranieri:
 
-a) che soggiornano a titolo di protezione temporanea, o per motivi umanitari ovvero hanno richiesto il relativo permesso di soggiorno e sono in attesa di una decisione su tale richiesta;
+a) che soggiornano a titolo di protezione temporanea, per cure mediche ovvero sono titolari dei permessi di soggiorno di cui agli articoli 18, 18-bis, 20-bis, 22, comma 12-quater, 42-bis nonche' del permesso di soggiorno rilasciato ai sensi dell'articolo 32, comma 3, del decreto legislativo 28 gennaio 2008, n. 25, ovvero hanno richiesto il relativo permesso di soggiorno e sono in attesa di una decisione su tale richiesta;
 
 b) che soggiornano in quanto beneficiari di protezione internazionale riconosciuta ai sensi della direttiva 2004/83/CE del Consiglio del 29 aprile 2004, cosi' come recepita dal decreto legislativo 19 novembre 2007, n. 251, e della direttiva 2005/85/CE del Consiglio del 1° dicembre 2005, cosi' come recepita dal decreto legislativo 28 gennaio 2008, n. 25, e successive modificazioni, ovvero hanno chiesto il riconoscimento di tale protezione e sono ancora in attesa di una decisione definitiva;
 
@@ -42,7 +42,7 @@ l) che sono destinatari di un provvedimento di espulsione anche se sospeso.
 
 a) la proposta di contratto di lavoro o l'offerta di lavoro vincolante della durata di almeno un anno, per lo svolgimento di una attivita' lavorativa che richiede il possesso di una qualifica professionale superiore, come indicata al comma 1, lettera a);
 
-b) il titolo di istruzione e la ... qualifica professionale superiore, come indicati al comma 1, lettera a), posseduti dallo straniero;
+b) il titolo di istruzione e la qualifica professionale superiore, come indicati al comma 1, lettera a), posseduti dallo straniero;
 
 c) l'importo dello stipendio annuale lordo, come ricavato dal contratto di lavoro ovvero dall'offerta vincolante, che non deve essere inferiore al triplo del livello minimo previsto per l'esenzione dalla partecipazione alla spesa sanitaria.
 

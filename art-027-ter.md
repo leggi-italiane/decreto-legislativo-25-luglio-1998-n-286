@@ -1,10 +1,10 @@
-## Art. 27-ter. · (Ingresso e soggiorno per ricerca).
+## Art. 27-ter. · (Ingresso e soggiorno per ricerca)
 
 1. L'ingresso ed il soggiorno per periodi superiori a tre mesi, al di fuori delle quote di cui all'articolo 3, comma 4, e' consentito a favore di stranieri in possesso di un titolo di dottorato o di un titolo di studio superiore, che nel Paese dove e' stato conseguito dia accesso a programmi di dottorato. Il cittadino straniero, denominato ricercatore ai soli fini dell'applicazione delle procedure previste nel presente articolo, e' selezionato da un istituto di ricerca iscritto nell'apposito elenco tenuto dal Ministero dell'universita' e della ricerca.
 
 1-bis. Le disposizioni di cui al comma 1 non si applicano agli stranieri:
 
-a) che soggiornano a titolo di protezione temporanea o per motivi umanitari;
+a) che soggiornano a titolo di protezione temporanea , per cure mediche ovvero sono titolari dei permessi di soggiorno di cui agli articoli 18, 18-bis, 20-bis, 22, comma 12-quater e 42-bis nonche' del permesso di soggiorno rilasciato ai sensi dell'articolo 32, comma 3, del decreto legislativo 28 gennaio 2008, n. 25;
 
 b) che soggiornano in quanto beneficiari di protezione internazionale come definita dall'articolo 2, comma 1, lettera a), del decreto legislativo 19 novembre 2007, n. 251, e successive modificazioni, ovvero hanno richiesto il riconoscimento di tale protezione e sono in attesa di una decisione definitiva;
 
@@ -32,15 +32,9 @@ d) le condizioni per la revoca dell'iscrizione nel caso di inosservanza alle nor
 
 3.Il ricercatore e l'istituto di ricerca di cui al comma 1 stipulano una convenzione di accoglienza con cui il ricercatore si impegna a realizzare l'attivita' di ricerca e l'istituto si impegna ad accogliere il ricercatore. L'attivita' di ricerca deve essere approvata dagli organi di amministrazione dell'istituto medesimo che valutano l'oggetto e la durata stimata della ricerca, i titoli in possesso del ricercatore rispetto all'oggetto della ricerca, certificati con una copia autenticata del titolo di studio, ed accertano la disponibilita' delle risorse finanziarie per la sua realizzazione. La convenzione stabilisce il rapporto giuridico e le condizioni di lavoro del ricercatore, le risorse mensili messe a sua disposizione, sufficienti a non gravare sul sistema di assistenza sociale, le spese per il viaggio di ritorno, e contiene, altresi', le indicazioni sul titolo o sullo scopo dell'attivita' di ricerca e sulla durata stimata, l'impegno del ricercatore a completare l'attivita' di ricerca, le informazioni sulla mobilita' del ricercatore in uno o in diversi secondi Stati membri, se gia' nota al momento della stipula della convenzione, l'indicazione della polizza assicurativa per malattia stipulata per il ricercatore ed i suoi familiari ovvero l'obbligo per l'istituto di provvedere alla loro iscrizione al Servizio sanitario nazionale.
 
-e' valutata caso per caso, tenendo conto del doppio dell'importo dell'assegno sociale, ed
+3-bis. La sussistenza delle risorse mensili di cui al comma 3 e' valutata caso per caso, tenendo conto del doppio dell'importo dell'assegno sociale, ed e' accertata e dichiarata da parte dell'istituto di ricerca nella convenzione di accoglienza, anche nel caso in cui la partecipazione del ricercatore all'attivita' di ricerca benefici del sostegno finanziario dell'Unione Europea, di un'organizzazione internazionale, di altro istituto di ricerca o di un soggetto estero ad esso assimilabile.
 
-all'attivita' di ricerca
-
-per ricerca
-
-La domanda indica gli estremi del passaporto in corso di validita' del ricercatore o di un documento equipollente. Lo sportello, acquisito dalla questura il parere sulla sussistenza di motivi ostativi all'ingresso del ricercatore nel territorio nazionale, rilascia il nulla osta entro trenta giorni dalla presentazione della richiesta ovvero, entro lo stesso termine, comunica al richiedente il rigetto.
-
-Il nulla osta e il codice fiscale del ricercatore sono trasmessi in via telematica dallo sportello unico agli uffici consolari all'estero per il rilascio del visto di ingresso da richiedere entro sei mesi dal rilascio del nulla osta. Il visto e' rilasciato prioritariamente rispetto ad altre tipologie di visto.
+4. La domanda di nulla osta per ricerca, corredata dell'attestato di iscrizione all'elenco di cui al comma 1 e di copia autentica della convenzione di accoglienza di cui al comma 3, e' presentata dall'istituto di ricerca allo sportello unico per l'immigrazione presso la prefettura-ufficio territoriale del Governo competente per il luogo ove si svolge il programma di ricerca. La domanda indica gli estremi del passaporto in corso di validita' del ricercatore o di un documento equipollente. Lo sportello, acquisito dalla questura il parere sulla sussistenza di motivi ostativi all'ingresso del ricercatore nel territorio nazionale, rilascia il nulla osta entro trenta giorni dalla presentazione della richiesta ovvero, entro lo stesso termine, comunica al richiedente il rigetto. Il nulla osta e il codice fiscale del ricercatore sono trasmessi in via telematica dallo sportello unico agli uffici consolari all'estero per il rilascio del visto di ingresso da richiedere entro sei mesi dal rilascio del nulla osta. Il visto e' rilasciato prioritariamente rispetto ad altre tipologie di visto.
 
 4-bis. In caso di irregolarita' sanabile o incompletezza della documentazione, l'istituto di ricerca e' invitato ad integrare la stessa e il termine di cui al comma 4 e' sospeso.
 
@@ -58,15 +52,13 @@ e) l'istituto di ricerca e' in corso di liquidazione o e' stato liquidato per in
 
 4-quater. Nei casi di cui al comma 4-ter, lettere c) e d), la decisione di rifiuto o di revoca e' adottata nel rispetto del principio di proporzionalita' e tiene conto delle circostanze specifiche del caso. La revoca del nulla osta e' comunicata in via telematica agli uffici consolari all'estero.
 
-In presenza di cause che rendono impossibile l'esecuzione della convenzione, l'istituto di ricerca ne informa tempestivamente lo sportello unico per i conseguenti adempimenti.
+5. La convenzione di accoglienza decade automaticamente nel caso di diniego al rilascio del nulla osta. In presenza di cause che rendono impossibile l'esecuzione della convenzione, l'istituto di ricerca ne informa tempestivamente lo sportello unico per i conseguenti adempimenti.
 
 6. Entro otto giorni lavorativi dall'ingresso nel territorio nazionale, il ricercatore dichiara la propria presenza allo sportello unico per l'immigrazione che ha rilasciato il nulla osta, ai fini dell'espletamento delle formalita' occorrenti al rilascio del permesso di soggiorno ai sensi del presente testo unico.
 
-Il permesso di soggiorno per ricerca, che reca la dicitura "ricercatore", e' rilasciato dal questore, ai sensi del presente testo unico, entro trenta giorni dall'espletamento delle formalita' di cui al comma 6, per la durata del programma di ricerca
+7. Il permesso di soggiorno per ricerca, che reca la dicitura "ricercatore", e' rilasciato dal questore, ai sensi del presente testo unico, entro trenta giorni dall'espletamento delle formalita' di cui al comma 6, per la durata del programma di ricerca e consente lo svolgimento dell'attivita' indicata nella convenzione di accoglienza nelle forme di lavoro subordinato, di lavoro autonomo o borsa di addestramento alla ricerca. In caso di proroga del programma di ricerca, il permesso di soggiorno e' rinnovato, per una durata pari alla proroga, previa presentazione del rinnovo della convenzione di accoglienza. Per il ricercatore che fa ingresso nel territorio nazionale sulla base di specifici programmi dell'Unione o multilaterali comprendenti misure sulla mobilita', il permesso di soggiorno fa riferimento a tali programmi.
 
-Per il ricercatore che fa ingresso nel territorio nazionale sulla base di specifici programmi dell'Unione o multilaterali comprendenti misure sulla mobilita', il permesso di soggiorno fa riferimento a tali programmi.
-
-per ricerca
+Nell'attesa del rilascio del permesso di soggiorno e' comunque consentita l'attivita' di ricerca. Per le finalita' di cui all'articolo 9, ai titolari di permesso di soggiorno per ricerca rilasciato sulla base di una borsa di addestramento alla ricerca si applicano le disposizioni previste per i titolari di permesso per motivi di studio o formazione professionale.
 
 7-bis. Il permesso di soggiorno non e' rilasciato o il suo rinnovo e' rifiutato, ovvero, se gia' rilasciato, e' revocato nei seguenti casi:
 
@@ -76,7 +68,7 @@ b) se risulta che il ricercatore non soddisfaceva o non soddisfa piu' le condizi
 
 8. Il ricongiungimento dei familiari di cui all'articolo 29, comma 1, lettere a) e b) e' consentito al ricercatore di cui ai commi 1 e 11-quinquies, indipendentemente dalla durata del suo permesso di soggiorno, ai sensi e alle condizioni previste dal medesimo articolo 29, ad eccezione del requisito di cui al comma 3, lettera a). Alla richiesta di ingresso dei familiari al seguito presentata contestualmente alla richiesta di nulla osta all'ingresso del ricercatore si applica il termine di cui al comma 4. Per l'ingresso dei familiari al seguito del ricercatore di cui al comma 11-quinquies e' richiesta la dimostrazione di aver risieduto, in qualita' di familiari, nel primo Stato membro. Ai familiari e' rilasciato un permesso di soggiorno per motivi familiari ai sensi dell'articolo 30, commi 2, 3 e 6, di durata pari a quello del ricercatore.
 
-Salvo quanto previsto dal comma 1-bis, la procedura di cui al comma 4 si applica anche al ricercatore regolarmente soggiornante nel territorio nazionale ad altro titolo.
+9. Salvo quanto previsto dal comma 1-bis, la procedura di cui al comma 4 si applica anche al ricercatore regolarmente soggiornante nel territorio nazionale ad altro titolo. In tale caso, al ricercatore e' rilasciato il permesso di soggiorno di cui al comma 7 in esenzione di visto e si prescinde dal requisito dell'effettiva residenza all'estero per la procedura di rilascio del nulla osta di cui al comma 4.
 
 9-bis. In presenza dei requisiti reddituali di cui all'articolo 29, comma 3, lettera b), e fermo restando il rispetto dell'obbligo di cui all'articolo 34, comma 3, lo straniero munito di passaporto valido o altro documento equipollente, che ha completato l'attivita' di ricerca, alla scadenza del permesso di cui al comma 7 puo' dichiarare la propria immediata disponibilita' allo svolgimento di attivita' lavorativa e alla partecipazione alle misure di politica attiva del lavoro presso i servizi per l'impiego, come previsto dall'articolo 19 del decreto legislativo 14 settembre 2015, n. 150, e richiedere un permesso di soggiorno di durata non inferiore a nove e non superiore a dodici mesi al fine di cercare un'occupazione o avviare un'impresa coerente con l'attivita' di ricerca completata. In tal caso il permesso di soggiorno dei familiari e' rinnovato per la stessa durata. In presenza dei requisiti previsti dal presente testo unico, puo' essere richiesta la conversione in permesso di soggiorno per lavoro.
 
