@@ -4,7 +4,7 @@
 
 a) un investimento di almeno euro 2.000.000 in titoli emessi dal Governo italiano e che vengano mantenuti per almeno due anni;
 
-b) un investimento di almeno euro 1.000.000 in strumenti rappresentativi del capitale di una societa' costituita e operante in Italia mantenuto per almeno due anni ovvero di almeno euro 500.000 nel caso tale societa' sia una start-up innovativa iscritta nella sezione speciale del registro delle imprese di cui all'articolo 25, comma 8, del decreto-legge 18 ottobre 2012, n. 179, convertito, con modificazioni, dalla legge 17 dicembre 2012, n. 221;
+b) un investimento di almeno euro 500.000 in strumenti rappresentativi del capitale di una societa' costituita e operante in Italia mantenuto per almeno due anni ovvero di almeno euro 250.000 nel caso tale societa' sia una start-up innovativa iscritta nella sezione speciale del registro delle imprese di cui all'articolo 25, comma 8, del decreto-legge 18 ottobre 2012, n. 179, convertito, con modificazioni, dalla legge 17 dicembre 2012, n. 221;
 
 c) una donazione a carattere filantropico di almeno euro 1.000.000 a sostegno di un progetto di pubblico interesse, nei settori della cultura, istruzione, gestione dell'immigrazione, ricerca scientifica, recupero di beni culturali e paesaggistici e che:
 
