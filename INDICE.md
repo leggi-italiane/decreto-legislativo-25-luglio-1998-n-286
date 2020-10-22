@@ -36,7 +36,7 @@
 - [Art. 18-bis. · (Permesso di soggiorno per le vittime di violenza domestica)](art-018-bis.md)
 - [Art. 19.](art-019.md)
 - [Art. 20.](art-020.md)
-- [Art. 20-bis. · (Permesso di soggiorno per calamita').](art-020-bis.md)
+- [Art. 20-bis. · (Permesso di soggiorno per calamita')](art-020-bis.md)
 - [TITOLO III · DISCIPLINA DEL LAVORO](altro/chp_V.md)
 - [art. 21](art-021.md)
 - [Art. 22. · Lavoro subordinato a tempo determinato e indeterminato](art-022.md)
