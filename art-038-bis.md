@@ -1,0 +1,5 @@
+## Art. 38-bis. · (Disposizioni in materia di soggiorni di breve durata per gli studenti delle filiazioni in Italia di universita' e istituti superiori di insegnamento a livello universitario stranieri).
+
+1. Le disposizioni della legge 28 maggio 2007, n. 68, si applicano agli studenti delle filiazioni in Italia di universita' e istituti superiori di insegnamento a livello universitario di cui all'articolo 2 della legge 14 gennaio 1999, n. 4, nel caso in cui il soggiorno in Italia dei predetti studenti non sia superiore a centocinquanta giorni. Si applicano le disposizioni dell'articolo 6, comma 8, del presente testo unico.
+
+2. Nei casi di cui al comma 1, la dichiarazione di presenza e' accompagnata da una dichiarazione di garanzia del legale rappresentante della filiazione o di un suo delegato, che si obbliga a comunicare entro quarantotto ore al questore territorialmente competente ogni variazione relativa alla presenza dello studente durante il suo soggiorno per motivi di studio. Le violazioni delle disposizioni del presente comma sono soggette alla sanzione amministrativa di cui all'articolo 7, comma 2-bis
