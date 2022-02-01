@@ -10,6 +10,7 @@
 - [II](altro/chp_II.md)
 - [Art. 4. · Ingresso nel territorio dello Stato (Legge 6 marzo 1998, n. 40, art. 4)](art-004.md)
 - [Art. 4-bis. · (Accordo di integrazione).](art-004-bis.md)
+- [Art. 4-ter. · (Proroga del visto).](art-004-ter.md)
 - [Art. 5. · Permesso di soggiorno (Legge 6 marzo 1998, n. 40, art. 5)](art-005.md)
 - [Art. 5-bis. · (Contratto di soggiorno per lavoro subordinato)](art-005-bis.md)
 - [art. 6](art-006.md)
