@@ -4,7 +4,7 @@ Stranieri in possesso di un permesso di soggiorno UE per soggiornanti di lungo p
 
 1. Lo straniero, titolare di un permesso di soggiorno UE per soggiornanti di lungo periodo rilasciato da altro Stato membro dell'Unione europea e in corso di validita', puo' chiedere di soggiornare sul territorio nazionale per un periodo superiore a tre mesi, al fine di:
 
-a) esercitare un'attivita' economica in qualita' di lavoratore subordinato o autonomo, ai sensi degli articoli 5, comma 3-bis, 22 e 26. Le certificazioni di cui all'articolo 26 sono rilasciate dallo Sportello unico per l'immigrazione;
+a) esercitare un'attivita' economica in qualita' di lavoratore subordinato o autonomo, ai sensi degli articoli 5, comma 3-bis, 22 e 26 , al di fuori delle quote di cui all'articolo 3, comma 4. Le certificazioni di cui all'articolo 26 sono rilasciate dallo Sportello unico per l'immigrazione;
 
 b) frequentare corsi di studio o di formazione professionale, ai sensi della vigente normativa;
 

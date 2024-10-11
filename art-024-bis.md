@@ -6,4 +6,4 @@
 
 3. L'asseverazione di cui al comma 2 non e' comunque richiesta con riferimento alle istanze presentate dalle organizzazioni dei datori di lavoro comparativamente piu' rappresentative sul piano nazionale che hanno sottoscritto con il Ministero del lavoro e delle politiche sociali un apposito protocollo di intesa con il quale si impegnano a garantire il rispetto, da parte dei propri associati, dei requisiti di cui al comma 1. In tali ipotesi trovano applicazione le disposizioni di cui all'articolo 27, comma 1-ter, secondo i termini e le modalita' di cui all'articolo 22, commi 5.01 e 6-bis.
 
-4. Resta ferma la possibilita', da parte dell'Ispettorato nazionale del lavoro, in collaborazione con l'Agenzia delle entrate, di effettuare controlli a campione sul rispetto dei requisiti e delle procedure di cui ai commi 1, 2 e 3.
+4. Resta ferma la possibilita', da parte dell'Ispettorato nazionale del lavoro, in collaborazione con l'Agenzia delle entrate e, relativamente al settore agricolo, con l'Agenzia per le erogazioni in agricoltura (AGEA),, di effettuare controlli a campione sul rispetto dei requisiti e delle procedure di cui ai commi 1, 2 e 3.

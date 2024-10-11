@@ -8,4 +8,4 @@ b) l'impegno al pagamento da parte del datore di lavoro delle spese di viaggio p
 
 2. Non costituisce titolo valido per il rilascio del permesso di soggiorno il contratto che non contenga le dichiarazioni di cui alle lettere a) e b) del comma 1.
 
-3. Il contratto di soggiorno per lavoro e' sottoscritto in base a quanto previsto dall'articolo 22 presso lo sportello unico per l'immigrazione della provincia nella quale risiede o ha sede legale il datore di lavoro o dove avra' luogo la prestazione lavorativa secondo le modalita' previste nel regolamento di attuazione
+3. COMMA ABROGATO DAL D.L. 11 OTTOBRE 2024, N. 145.
