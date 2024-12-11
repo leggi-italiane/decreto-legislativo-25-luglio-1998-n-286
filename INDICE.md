@@ -36,7 +36,7 @@
 - [IV](altro/chp_IV.md)
 - [Art. 18. · Soggiorno per motivi di protezione sociale (Legge 6 marzo 1998, n. 40, art. 16)](art-018.md)
 - [Art. 18-bis. · (Permesso di soggiorno per le vittime di violenza domestica)](art-018-bis.md)
-- [Art. 18-ter. · (Permesso di soggiorno per gli stranieri vittime di intermediazione illecita e sfruttamento del lavoro).](art-018-ter.md)
+- [Art. 18-ter. · (Permesso di soggiorno per gli stranieri vittime di intermediazione illecita e sfruttamento del lavoro)](art-018-ter.md)
 - [Art. 19.](art-019.md)
 - [Art. 20.](art-020.md)
 - [Art. 20-bis. · (Permesso di soggiorno per calamita')](art-020-bis.md)

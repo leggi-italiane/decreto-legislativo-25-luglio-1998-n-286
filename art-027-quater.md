@@ -54,7 +54,7 @@ c) l'importo della retribuzione annuale, come ricavato dal contratto di lavoro o
 
 5-ter. In deroga all'articolo 22, comma 2, il datore di lavoro non e' tenuto a verificare presso il centro dell'impiego competente la disponibilita' di un lavoratore presente sul territorio nazionale, qualora la domanda di Carta blu UE riguardi un cittadino di paese terzo gia' titolare di altro titolo di soggiorno, rilasciato ai fini dello svolgimento di un lavoro altamente qualificato.
 
-6. Lo sportello unico per l'immigrazione ... rilascia il nulla osta al lavoro non oltre novanta giorni dalla presentazione della domanda ovvero, entro il medesimo termine, comunica al datore di lavoro il rigetto della stessa. Gli stranieri di cui al comma 2, lettera c), del presente articolo, regolarmente soggiornanti sul territorio nazionale, accedono alla procedura di rilascio del nulla osta al lavoro a prescindere dal requisito dell'effettiva residenza all'estero.
+6. Lo sportello unico per l'immigrazione rilascia il nulla osta al lavoro non oltre novanta giorni dalla presentazione della domanda ovvero, entro il medesimo termine, comunica al datore di lavoro il rigetto della stessa. Gli stranieri di cui al comma 2, lettera c), del presente articolo, regolarmente soggiornanti sul territorio nazionale, accedono alla procedura di rilascio del nulla osta al lavoro a prescindere dal requisito dell'effettiva residenza all'estero.
 
 7. COMMA ABROGATO DAL D.LGS. 18 OTTOBRE 2023, N. 152.
 
@@ -112,7 +112,7 @@ Il nulla osta e' rifiutato o, se gia' rilasciato, e' revocato nei casi di cui ai
 
 18. Per quanto non espressamente previsto dal presente articolo trovano applicazione le disposizioni di cui all'articolo 22, in quanto compatibili.
 
-18-bis. Le informazioni relative ai requisiti e alle procedure necessarie per ottenere una Carta blu UE sono pubblicate sui rispettivi siti istituzionali del Ministero del lavoro e delle politiche sociali, del Ministero dell'interno e del Ministero degli affari esteri e della cooperazione internazionale.
+18-bis. Le informazioni relative ai requisiti e alle procedure necessarie per ottenere una Carta blu UE sono pubblicate sui rispettivi siti istituzionali del Ministero del lavoro e delle politiche sociali, del Ministero delle imprese e del made in Italy, del Ministero dell'interno e del Ministero degli affari esteri e della cooperazione internazionale. Al fine di garantire la piu' vasta divulgazione delle predette informazioni, le camere di commercio, industria, artigianato e agricoltura inseriscono nei propri siti internet istituzionali una sezione dedicata alle modalita' di rilascio della Carta blu UE.
 
 18-ter. Il Ministero del lavoro e delle politiche sociali comunica con cadenza annuale alla Commissione europea e ogniqualvolta vi siano variazioni:
 
