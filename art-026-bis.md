@@ -4,8 +4,6 @@
 
 a) un investimento di almeno euro 2.000.000 in titoli emessi dal Governo italiano e che vengano mantenuti per almeno due anni;
 
-b) un investimento di almeno euro 500.000 in strumenti rappresentativi del capitale di una societa' costituita e operante in Italia mantenuto per almeno due anni ovvero di almeno euro 250.000 nel caso tale societa' sia una start-up innovativa iscritta nella sezione speciale del registro delle imprese di cui all'articolo 25, comma 8, del decreto-legge 18 ottobre 2012, n. 179, convertito, con modificazioni, dalla legge 17 dicembre 2012, n. 221;
-
 c) una donazione a carattere filantropico di almeno euro 1.000.000 a sostegno di un progetto di pubblico interesse, nei settori della cultura, istruzione, gestione dell'immigrazione, ricerca scientifica, recupero di beni culturali e paesaggistici e che:
 
 1) dimostrano di essere titolari e beneficiari effettivi di un importo almeno pari a euro 2.000.000, nel caso di cui alla lettera a), o euro 1.000.000, nei casi di cui alla lettera b) e alla presente lettera, importo che deve essere in ciascun caso disponibile e trasferibile in Italia;
@@ -28,13 +26,13 @@ d) dichiarazione scritta di cui al comma 1, lettera c), numero 2), contenente un
 
 3-bis. Qualora la richiesta del nulla osta di cui al comma 3 sia presentata dal legale rappresentante della persona giuridica straniera, l'autorita' amministrativa, individuata con il decreto di cui al comma 2, richiede al Ministero degli affari esteri e della cooperazione internazionale la preliminare verifica sulla sussistenza della condizione di reciprocita' di cui all'articolo 16 delle disposizioni sulla legge in generale premesse al codice civile.
 
-3-ter. Il rilascio del nulla osta ai sensi del comma 3-bis reca l'attestazione dell'avvenuta verifica della condizione di reciprocita' di cui all'articolo 16 delle disposizioni sulla legge in generale premesse al codice civile
+3-ter. Il rilascio del nulla osta ai sensi del comma 3-bis reca l'attestazione dell'avvenuta verifica della condizione di reciprocita' di cui all'articolo 16 delle disposizioni sulla legge in generale premesse al codice civile.
 
 4. COMMA ABROGATO DAL D.LGS. 25 MAGGIO 2017, N. 90.
 
 5. Al titolare del visto per investitori e' rilasciato, in conformita' alle disposizioni del presente testo unico, un permesso di soggiorno biennale recante la dicitura "per investitori", revocabile anche prima della scadenza quando l'autorita' amministrativa individuata con il decreto di cui al comma 2 comunica alla questura che lo straniero non ha effettuato l'investimento o la donazione di cui al comma 1 entro tre mesi dalla data di ingresso in Italia o ha dismesso l'investimento prima della scadenza del termine di due anni di cui al comma 1, lettere a) e b).
 
-5-bis. Il soggetto titolare del permesso di soggiorno per investitori esercita gli stessi diritti inerenti al permesso di soggiorno per lavoro autonomo di cui all'articolo 26, e' esonerato dalla verifica della condizione di reciprocita' di cui all'articolo 16 delle disposizioni sulla legge in generale premesse al codice civile e, per la durata complessiva di cinque anni a decorrere dal primo rilascio, e' esonerato dall'obbligo della sottoscrizione dell'accordo di integrazione di cui all'articolo 4-bis e dagli obblighi inerenti alla continuita' del soggiorno in Italia previsti dal regolamento di attuazione
+5-bis. Il soggetto titolare del permesso di soggiorno per investitori esercita gli stessi diritti inerenti al permesso di soggiorno per lavoro autonomo di cui all'articolo 26, e' esonerato dalla verifica della condizione di reciprocita' di cui all'articolo 16 delle disposizioni sulla legge in generale premesse al codice civile e, per la durata complessiva di cinque anni a decorrere dal primo rilascio, e' esonerato dall'obbligo della sottoscrizione dell'accordo di integrazione di cui all'articolo 4-bis e dagli obblighi inerenti alla continuita' del soggiorno in Italia previsti dal regolamento di attuazione.
 
 6. Il permesso di soggiorno per investitori e' rinnovabile per periodi ulteriori di tre anni, previa valutazione positiva, da parte dell'autorita' amministrativa individuata con il decreto di cui al comma 2, della documentazione comprovante che la somma di cui al comma 1 e' stata interamente impiegata entro tre mesi dalla data di ingresso in Italia e che risulta ancora investita negli strumenti finanziari di cui al comma 1.
 
