@@ -1,4 +1,4 @@
-## Art. 27-quinquies. · (Ingresso e soggiorno nell'ambito di trasferimenti intra-societari).
+## Art. 27-quinquies. · (Ingresso e soggiorno nell'ambito di trasferimenti intra-societari)
 
 1. L'ingresso e il soggiorno in Italia per svolgere prestazioni di lavoro subordinato nell'ambito di trasferimenti intra-societari per periodi superiori a tre mesi e' consentito, al di fuori delle quote di cui all'articolo 3, comma 4, agli stranieri che soggiornano fuori del territorio dell'Unione europea al momento della domanda di ingresso o che sono stati gia' ammessi nel territorio di un altro Stato membro e che chiedono di essere ammessi nel territorio nazionale in qualita' di:
 
@@ -55,6 +55,8 @@ h) l'impegno ad adempiere agli obblighi previdenziali e assistenziali previsti d
 6. La richiesta di nulla osta al trasferimento intra-societario contiene altresi' l'impegno dell'entita' ospitante a comunicare allo sportello unico per l'immigrazione ogni variazione del rapporto di lavoro che incide sulle condizioni di ammissione di cui al comma 5.
 
 7. La documentazione relativa ai requisiti di cui al comma 1 e alle condizioni di cui al comma 5 e' presentata, dall'entita' ospitante, entro dieci giorni dalla presentazione della richiesta, allo sportello unico per l'immigrazione di cui al medesimo comma 5, che procede alla verifica della regolarita', della completezza e dell'idoneita' della stessa. In caso di irregolarita' sanabile o incompletezza della documentazione, l'entita' ospitante e' invitata ad integrare la stessa ed il termine di cui al comma 8 e' sospeso fino alla regolarizzazione della documentazione.
+
+7-bis. Le amministrazioni effettuano i controlli di veridicita' sulle dichiarazioni fornite dall'entita' ospitante, secondo le modalita' e con gli effetti di cui all'articolo 71 del testo unico delle disposizioni legislative e regolamentari in materia di documentazione amministrativa, di cui al decreto del Presidente della Repubblica 28 dicembre 2000, n. 445.
 
 8. Lo sportello unico per l'immigrazione, nel complessivo termine massimo di quarantacinque giorni dalla presentazione della richiesta, acquisiti i pareri di competenza della sede territoriale dell'Ispettorato nazionale del lavoro per la verifica delle condizioni di cui al comma 5 e della questura per la verifica della insussistenza di motivi ostativi all'ingresso dello straniero ai sensi dell'articolo 31, comma 1, del regolamento di attuazione, rilascia il nulla osta o, entro il medesimo termine, comunica al richiedente il rigetto dello stesso. Il nulla osta e il codice fiscale dello straniero sono trasmessi in via telematica dallo sportello unico per l'immigrazione agli Uffici consolari per il rilascio del visto. Il nulla osta ha validita' per un periodo non superiore a sei mesi dalla data del rilascio.
 
