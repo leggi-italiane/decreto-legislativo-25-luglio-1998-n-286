@@ -8,7 +8,7 @@
 
 4. La richiesta di nulla osta di cui al comma 2 e' presentata dall'entita' ospitante allo sportello unico per l'immigrazione presso la prefettura-ufficio territoriale del Governo della provincia in cui ha sede legale l'entita' ospitante e indica a pena di rigetto la sussistenza delle condizioni di cui all'articolo 27-quinquies, comma 5, lettere a), c), e), f) ed h). Si applicano le disposizioni di cui all'articolo 27-quinquies, commi 6, 7, 8, primo periodo, e 9. Nel caso in cui lo straniero e' gia' presente nel territorio nazionale ai sensi del comma 1, la richiesta di nulla osta e' presentata entro novanta giorni dal suo ingresso.
 
-4-bis. Le amministrazioni effettuano i controlli di veridicita' sulle dichiarazioni fornite dall'entita' ospitante, secondo le modalita' e con gli effetti di cui all'articolo 71 del testo unico delle disposizioni legislative e regolamentari in materia di documentazione amministrativa, di cui al decreto del Presidente della Repubblica 28 dicembre 2000, n. 445.
+4-bis. Le amministrazioni effettuano i controlli sulla veridicita' delle dichiarazioni fornite dall'entita' ospitante, secondo le modalita' e con gli effetti di cui all'articolo 71 del testo unico delle disposizioni legislative e regolamentari in materia di documentazione amministrativa, di cui al decreto del Presidente della Repubblica 28 dicembre 2000, n. 445.
 
 5. La documentazione e le informazioni relative alle condizioni di cui al comma 4 sono fornite in lingua italiana.
 
