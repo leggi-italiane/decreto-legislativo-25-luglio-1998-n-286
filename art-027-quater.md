@@ -54,7 +54,7 @@ c) l'importo della retribuzione annuale, come ricavato dal contratto di lavoro o
 
 5-ter. In deroga all'articolo 22, comma 2, il datore di lavoro non e' tenuto a verificare presso il centro dell'impiego competente la disponibilita' di un lavoratore presente sul territorio nazionale, qualora la domanda di Carta blu UE riguardi un cittadino di paese terzo gia' titolare di altro titolo di soggiorno, rilasciato ai fini dello svolgimento di un lavoro altamente qualificato.
 
-6. Lo sportello unico per l'immigrazione rilascia il nulla osta al lavoro non oltre novanta giorni dalla presentazione della domanda ovvero, entro il medesimo termine, comunica al datore di lavoro il rigetto della stessa. Gli stranieri di cui al comma 2, lettera c), del presente articolo, regolarmente soggiornanti sul territorio nazionale, accedono alla procedura di rilascio del nulla osta al lavoro a prescindere dal requisito dell'effettiva residenza all'estero.
+6. Lo sportello unico per l'immigrazione rilascia il nulla osta al lavoro non oltre trenta giorni dalla presentazione della domanda ovvero, entro il medesimo termine, comunica al datore di lavoro il rigetto della stessa. Gli stranieri di cui al comma 2, lettera c), del presente articolo, regolarmente soggiornanti sul territorio nazionale, accedono alla procedura di rilascio del nulla osta al lavoro a prescindere dal requisito dell'effettiva residenza all'estero.
 
 7. COMMA ABROGATO DAL D.LGS. 18 OTTOBRE 2023, N. 152.
 
